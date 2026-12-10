@@ -4,7 +4,7 @@
 
 Сделать маленький простой сервис (сам или сгенерировать) и поднять для него полный мониторинг: метрики, логи и трейсы. Метрики и логи смотрим в Grafana, трейсы — отдельно в Jaeger. Это все три кита observability на одном своём сервисе.
 
-Инструменты:
+### Инструменты:
 
 - FastAPI — для создания небольшого HTTP-сервиса на Python.
 
@@ -26,7 +26,7 @@
 
 - Alertmanager — для обработки срабатывающих оповещений.
 
-Запуск:
+### Запуск:
 
 docker compose config
 
@@ -39,14 +39,17 @@ docker compose logs -f app
 
 *были проблемы с относительным расположением файлов и с портами, тк брала код из работ по контейнеризации
 
-Ссылки на сервисы: 
-FastAPI http://localhost:8000
-Prometheus http://localhost:9090
-Grafana http://localhost:3000
-Loki http://localhost:3100
-Alloy http://localhost:12345
-Jaeger http://localhost:16686
-Alertmanager http://localhost:9093
+### Ссылки на сервисы: 
+
+| FastAPI | http://localhost:8000 |
+| --- | --- | --- |
+| Prometheus | http://localhost:9090 |
+| Grafana | http://localhost:3000 |
+| Loki | http://localhost:3100 |
+| Alloy | http://localhost:12345 |
+| Jaeger | http://localhost:16686 |
+| Alertmanager |  http://localhost:9093 |
+
 
 *было непонятно как настроить работать и настроить grafana, с этим помог gpt (интересно что теперь для инструкций он может добавлять скриншоты)
 
