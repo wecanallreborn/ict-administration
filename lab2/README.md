@@ -61,6 +61,8 @@ docker compose logs -f app
 | Errors | Процент запросов в секунду | sum(rate(http_errors_total[5m]))/sum(rate(http_requests_total[5m]))* 100 |
 | Duration | Процентиль времени ответа| histogram_quantile(0.95,sum by (le) (rate(http_request_duration_seconds_bucket[5m]))) |
 
+Нажатии кнопок отражаются на соотвествующих графиках. 
+
 ### Проверка Loki и Alloy:
 
 curl -i http://localhost:3100/ready
