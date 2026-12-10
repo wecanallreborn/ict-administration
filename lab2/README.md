@@ -42,7 +42,7 @@ docker compose logs -f app
 ### Ссылки на сервисы: 
 
 | FastAPI | http://localhost:8000 |
-| --- | --- | --- |
+| --- | --- |
 | Prometheus | http://localhost:9090 |
 | Grafana | http://localhost:3000 |
 | Loki | http://localhost:3100 |
